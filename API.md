@@ -1,14 +1,15 @@
-Kingdoms API is one of the things that was reconsidered a lot when it was being coded. It's quite stable and easy to learn.\
-Anyone with basic Java knowledge can use the API.\
-The API will definitely change if needed without hesitation, so some plugins might break after API updates.
+王国的API是经过再三考虑后才编写的. 该API非常稳定且易懂
+任何拥有Java基础的人都可以使用该API.
+如果有需要, API 会毫不犹豫地被更改, 因此某些插件可能会在API更新后中断.
 
-### Getting Started
-Don't forget to add `Kingdoms` to your `plugin.yml` -> `softdepend`\
-You need to replace `version` with the version on [Spigot](https://www.spigotmc.org/resources/77670/) in the following:
+### 开始
+不要忘记将 `Kingdoms` 加入到你的 `plugin.yml` -> `softdepend`
+你需要将 `version`替换为 [Spigot](https://www.spigotmc.org/resources/77670/) 中的版本, 像这样:
 
-**Note:** You might get some errors about XSeries due to some local changes in some builds. So just exclude XSeries if you got that error.
+**Note:** 由于某些构建中的某些本地更改, 您可能会收到有关 XSeries 的一些错误. 因此, 如果出现该错误, 只需排除 XSeries.
 
 **Maven**
+
 ```xml
 <dependency>
     <groupId>com.github.cryptomorin</groupId>
@@ -18,6 +19,7 @@ You need to replace `version` with the version on [Spigot](https://www.spigotmc.
 </dependency>
 ```
 **Gradle**
+
 ```gradle
 repositories {
     mavenCentral()
@@ -27,10 +29,22 @@ dependencies {
     compileOnly 'com.github.cryptomorin:kingdoms:version'
 }
 ```
-**Manual**
-You can download the plugin for free on the [Discord](https://discord.gg/cKsSwtt) server.
+**Gradle Kotlin DSL**
 
-All the objects have optimized `equals` and `hashCode` methods that can be used, **but** it's always recommended to choose the correct data from the object you want to compare. For example, never use `equals` for Lands, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
+```kotlin
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly("com.github.cryptomorin:kingdoms:version")
+}
+```
+
+**手动**
+你可以从 [Discord](https://discord.gg/cKsSwtt) 服务器上免费下载到该插件.
+
+所有的对象都针对 `equals` 和 `hashCode` 方法优化过, 所以这些方法可以使用, **但是** 强烈建议只选择特定字段来用来比较. 例如, 永远不要在比较Lands 的时候使用`equls`, they have optimized methods, but not when you're trying to compare them normally. Refer to [Optimization](https://github.com/CryptoMorin/KingdomsX/wiki/API#optimization) section for more info.
 
 You can figure out most of the things you're looking for just by following your IDE's auto completion. Take a look at some examples at the end of the page.\
 90% of the API is thread-safe unless the method is dealing with Bukkit related operations. Most of the API is also marked with [Nullability Annotations](https://www.jetbrains.com/help/idea/nullable-and-notnull-annotations.html).
