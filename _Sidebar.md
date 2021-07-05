@@ -1,5 +1,5 @@
 * [主页](https://github.com/Minecraft-Maxmc/KingdomsX-ChineseTranslation/wiki)
-* [特性](https://github.com/Minecraft-Maxmc/KingdomsX-ChineseTranslation/wiki/Features)
+* [特性](Features.md)
 * [安装](https://github.com/Minecraft-Maxmc/KingdomsX-ChineseTranslation/wiki/Installation)
   * [设置](https://github.com/Minecraft-Maxmc/KingdomsX-ChineseTranslation/wiki/Installation#setup)
   * [兼容性](https://github.com/Minecraft-Maxmc/KingdomsX-ChineseTranslation/wiki/Installation#compatibility)
